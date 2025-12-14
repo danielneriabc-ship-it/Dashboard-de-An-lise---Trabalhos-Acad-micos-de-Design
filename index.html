@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Análise - Design SA</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h1>Dashboard de Análise - Trabalhos Acadêmicos de Design</h1>
+                <p class="subtitle">Análise completa de 48 trabalhos acadêmicos (2017-2025)</p>
+            </div>
+        </header>
+
+        <!-- Filtros -->
+        <section class="filters-section">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label for="filterYear">Filtrar por Ano:</label>
+                    <select id="filterYear" class="filter-select">
+                        <option value="all">Todos os Anos</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="filterVertente">Filtrar por Vertente:</label>
+                    <select id="filterVertente" class="filter-select">
+                        <option value="all">Todas as Vertentes</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="filterOrientador">Filtrar por Orientador:</label>
+                    <select id="filterOrientador" class="filter-select">
+                        <option value="all">Todos os Orientadores</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="searchInput">Buscar:</label>
+                    <input type="text" id="searchInput" class="filter-input" placeholder="Buscar por título, autor ou palavras-chave...">
+                </div>
+                <button id="resetFilters" class="reset-button">Limpar Filtros</button>
+            </div>
+        </section>
+
+        <!-- KPIs -->
+        <section class="kpis-section">
+            <div class="kpi-card">
+                <div class="kpi-icon">📚</div>
+                <div class="kpi-content">
+                    <h3 class="kpi-value" id="totalTrabalhos">0</h3>
+                    <p class="kpi-label">Total de Trabalhos</p>
+                </div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon">📅</div>
+                <div class="kpi-content">
+                    <h3 class="kpi-value" id="periodoAnalise">-</h3>
+                    <p class="kpi-label">Período de Análise</p>
+                </div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon">🎨</div>
+                <div class="kpi-content">
+                    <h3 class="kpi-value" id="totalVertentes">0</h3>
+                    <p class="kpi-label">Vertentes do Design</p>
+                </div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon">👨‍🏫</div>
+                <div class="kpi-content">
+                    <h3 class="kpi-value" id="totalOrientadores">0</h3>
+                    <p class="kpi-label">Orientadores Ativos</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gráficos -->
+        <section class="charts-section">
+            <div class="chart-container">
+                <div class="chart-card">
+                    <h3 class="chart-title">Evolução Temporal de Trabalhos</h3>
+                    <canvas id="chartAnos"></canvas>
+                </div>
+            </div>
+            <div class="chart-container">
+                <div class="chart-card">
+                    <h3 class="chart-title">Distribuição por Vertente do Design</h3>
+                    <canvas id="chartVertentes"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="charts-section">
+            <div class="chart-container">
+                <div class="chart-card">
+                    <h3 class="chart-title">Top 10 Orientadores Mais Ativos</h3>
+                    <canvas id="chartOrientadores"></canvas>
+                </div>
+            </div>
+            <div class="chart-container">
+                <div class="chart-card">
+                    <h3 class="chart-title">Palavras-chave Mais Frequentes</h3>
+                    <canvas id="chartKeywords"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabela de Trabalhos -->
+        <section class="table-section">
+            <div class="table-card">
+                <div class="table-header">
+                    <h3 class="table-title">Lista de Trabalhos</h3>
+                    <div class="table-info">
+                        <span id="tableCount">0 trabalhos encontrados</span>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="trabalhosTable">
+                        <thead>
+                            <tr>
+                                <th>Ano</th>
+                                <th>Título</th>
+                                <th>Autor</th>
+                                <th>Orientador</th>
+                                <th>Vertente</th>
+                                <th>Palavras-chave</th>
+                            </tr>
+                        </thead>
+                        <tbody id="trabalhosTableBody">
+                            <!-- Dados serão inseridos via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>Dashboard de Análise - Design SA © 2025 | Dados atualizados em tempo real</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

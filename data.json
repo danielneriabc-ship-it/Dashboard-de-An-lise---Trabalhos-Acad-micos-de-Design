@@ -1,0 +1,488 @@
+{
+  "total_trabalhos": 47,
+  "anos": {
+    "2017": 11,
+    "2018": 2,
+    "2019": 1,
+    "2020": 1,
+    "2021": 4,
+    "2022": 5,
+    "2023": 6,
+    "2024": 9,
+    "2025": 8
+  },
+  "vertentes": {
+    "Web Design": 10,
+    "Design Social": 9,
+    "Design Gráfico": 8,
+    "Design Audiovisual": 4,
+    "Design Estratégico": 4,
+    "Design de Produto": 3,
+    "Character Design": 3,
+    "Design de Moda": 2,
+    "Game Design": 2,
+    "Design Instrucional": 2
+  },
+  "orientadores": {
+    "Eudaldo Francisco dos Santos Filho": 14,
+    "Josemeire Machado Dias": 7,
+    "Rodrigo Luz Santos": 4,
+    "Djalma Fiuza Almeida": 4,
+    "Félix de Souza Neto": 2,
+    "Pereira Filipe Tiago Lima Silveira Carina Santos": 1,
+    "Antônio Ferreira da Silva Neto": 1,
+    "Ana Beatriz Simon Factum": 1,
+    "José Wilker Mendes de Araújo": 1,
+    "Nilda Silva de Oliveira": 1,
+    "Elias Cunha Bitencourt": 1,
+    "Andrea de Matos Machado": 1,
+    "Marcus Vinícius de Sousa Santos": 1
+  },
+  "top_keywords": {
+    "Design": 8,
+    "Design Emocional": 5,
+    "Iconografia": 4,
+    "design": 3,
+    "Usabilidade": 2,
+    "Marca": 2,
+    "Identidade visual": 2,
+    "Animação": 2,
+    "Arte-educação": 2,
+    "Jogos Digitais": 2,
+    "Design de personagem": 2,
+    "Comunicação visual": 2,
+    "Design estratégico": 2,
+    "candomblé": 1,
+    "arquétipo": 1,
+    "Design de Interfaces": 1,
+    "Dispositivos Móveis": 1,
+    "Cores": 1,
+    "Marketing": 1,
+    "Percepção visual": 1
+  },
+  "trabalhos": [
+    {
+      "Título": "ARQUÉTIPOS DO CANDOMBLÉ E SEU CONTRIBUTO AO DESIGN SOTEROPOLITANO",
+      "Autor": "Viviane Pereira da Mata",
+      "Data": 2017,
+      "Orientador": " Ana Beatriz! Simon! Factum",
+      "Palavras-chave": "Design; Candomblé; Arquétipo",
+      "Resumo": "Uma das características marcantes do Brasil é ser um país multicultural, fator que agregou valores na cultura nacional, fruto da integração dos povos que aqui viviam e aqui chegaram. Dentre aqueles que constituem a sociedade brasileira, temos o povo descendente dos povos trazidos em condição de escravos. A influência da cultura africana é percebida na culinária, na música, da dança, no vocabulário, na religiosidade e também no design, uma vez que este reflete a cultura de um povo, de um lugar. É sabido que ramos da ciência, como a antropologia, investiga essas influências, porém pouco é encontrado a respeito do legado da cultura dos filhos da África e o design. Esta monografia, é resultado da investigação do emprego das referências provenientes dos arquétipos dos Orixás do Candomblé, representantes de uma pequena parcela da cultura afrodescendente integrada e adquirida, demonstrando como repercute essa influência no design contemporâneo na cidade de Salvador, principal destino dos africanos escravizados que deu ao Brasil, elementos capazes de reafirmar a singularidade de sua identidade, fortalecendo a originalidade e a riqueza de seu povo também no Design. Através de uma revisão de bibliografia, de conversas com fiéis e realizando um levantamento de exemplos do emprego de arquétipos dos Orixás na produção do Design soteropolitano. Como resultado ter-se-á uma catalogação do material levantado, que será utilizado a posteriori para a produção de uma publicação sobre o design referenciado na cultura afro-brasileira e mais especificamente nos arquétipos do Candomblé.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "Estratégias de usabilidade para otimização de interfaces aplicadas no desenvolvimento do cota mais",
+      "Autor": "André da Silva Nascimento",
+      "Data": 2017,
+      "Orientador": "Josemeire Machado Dias",
+      "Palavras-chave": "Usabilidade; Design de Interfaces; Dispositivos Móveis",
+      "Resumo": "Esta Pesquisa tem como objetivo apresentar estratégias de usabilidade aplicadas no desenvolvimento de um aplicativo de cotação para dispositivos móveis. A necessidade do estudo de usabilidade para interfaces móveis se dá diante do constante crescimento do uso de smartphones e tablets e da mudança na forma como interagimos com esses dispositivos. A Pesquisa reúne estudos de usabilidade publicados em livros e artigos de alguns dos principais autores especializados em UX (experiência de usuário) como Jackob Nielsen, James Garrett e Steve Krug. Por meio da pesquisa foi possível detalhar os cinco componentes que definem a usabilidade como um atributo quantitativo, além de identificar as principais dificuldades e aspectos que devem ser levados em consideração ao desenvolver interfaces. O material teórico reunido foi posto em prática no processo de desenvolvimento de um aplicativo denominado Cota Mais, voltado para cotação de produtos em casas de materiais de construção. Todas as etapas da criação do Cota Mais seguiram a metodologia baseada nos cinco planos introduzidos por James Garrett (2011), que abordam o desenvolvimento de sistemas desde a estratégia, adotada junto ao cliente, até o projeto da superfície ou interface do programa. No plano onde se encontra a análise de similares, foi aplicada a metodologia de perspectivas (DIAS,et al., 2013), sobre os olhares do designer e do usuário. Assim, espera-se que esse estudo possa auxiliar na produção de aplicativos cujas interfaces facilitem a interação dos seus usuários na dinâmica de cotações.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "As cores no Marketing: Estudo de caso: Marca do McDonald’s",
+      "Autor": "Gabriele Rocha",
+      "Data": 2017,
+      "Orientador": "José Wilker Mendes de Araújo",
+      "Palavras-chave": "Cores; Marketing; Percepção visual; Marca; Design; McDonald's",
+      "Resumo": "Este trabalho visa contribuir para a aplicação da cor em marcas, tendo uma das maiores empresas de fastfood do mundo, a McDonald’s, como estudo de caso, observando aspectos que influenciam a utilização da cor no marketing da empresa.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "O Estudo das identidades visuais flexíveis com aplicação na identidade visual da UNEB",
+      "Autor": "Julia de Oliveira da Silva",
+      "Data": 2017,
+      "Orientador": "José Wilker Mendes de Araújo",
+      "Palavras-chave": "Logo; Identidade Visual Flexível; Design Gráfico; Identidade visual",
+      "Resumo": "Este projeto de pesquisa busca discorrer sobre o uso de identidades visuais flexíveis no âmbito do Design Gráfico. O projeto se desenvolve desde um levantamento bibliográfico a respeito das mudanças adotadas na criação de identidades visuais na contemporaneidade, passando por uma investigação a respeito de serviços e instituições que se utilizaram da concepção de identidades visuais pós-modernistas e quais objetivos buscavam alcançar, analisando o processo de criação de uma identidade visual flexível e suas características, culminando assim em uma proposta de redesign da identidade visual da UNEB, com o propósito de torná-la mais dinâmica e flexível.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "Sobre o medo de sentir medo: A visibilização da síndrome do pânico por meio do Motion Design",
+      "Autor": "Leandro Mendes",
+      "Data": 2017,
+      "Orientador": "Isa MAria Faria TRigo",
+      "Palavras-chave": "Motion Design; Animação; Síndrome do Pânico; Transtornos de Ansiedade; Design; Motion Graphics",
+      "Resumo": "Diante de uma realidade em que os transtornos ansiosos são pouco compreendidos pela maior parte do coletivo, propiciando a concepção equivocada de que os indivíduos inseridos neste contexto vivem uma condição exclusiva e incompreensível que retroalimenta o ciclo de invisibilização dos transtornos, o presente trabalho consiste no desenvolvimento do projeto de uma animação que visibilize a síndrome do pânico e suas complexidades através das vivências do seu autor. Assim, além da experiência pessoal, objetiva-se o aprofundamento no campo teórico relacionado à problemática abordada e de habilidades e competências referentes ao motion design, facilitando a construção da narrativa que compartilhará uma verdade que será expressa pela linguagem audiovisual da animação. Para viabilização do vídeo, estão inclusos no projeto as etapas de fundamentação teórica, de organização e execuções técnicas que guiarão a representação visual do produto final e suas contribuições para área e para o autor enquanto futuro profissional.",
+      "Vertente do Design (Keywords)": "Design Audiovisual"
+    },
+    {
+      "Título": "Designer Gráfica: uma investigação acerca da participação de mulheres na história do design gráfico brasileiro",
+      "Autor": "Luíze Lemos de Araújo,",
+      "Data": 2017,
+      "Orientador": "Ana Beatriz Simon Factum",
+      "Palavras-chave": "Design Gráfico; Feminismo; Mulher; História do Design",
+      "Resumo": "Reconhecendo a escassa literatura sobre o tema no Brasil, esta pesquisa investiga a produção nacional das mulheres no design gráfico, desde a década de 70, até a contemporaneidade. Com o objetivo de mapear e divulgar os trabalhos produzidos por mulheres designers gráficas, busca-se recontar, através de levantamentos bibliográficos e entrevistas, a história do design gráfico brasileiro, privilegiando as contribuições femininas e as produções do estado da Bahia. Visa-se atingir esse objetivo através da elaboração de dois produtos inter-relacionados: um portal que disponibilizará produções gráficas de mulheres contemporâneas e um livro de entrevistas com personalidades femininas relevantes para o panorama do design gráfico brasileiro.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "REFERÊNCIAS IMAGÉTICAS DE AZULEJOS, EM CASARIOS DO BAIRRO SANTO ANTÔNIO (SALVADOR – BA), APLICADAS AO DESIGN DE SUPERFÍCIES",
+      "Autor": "JACKSOM DIEGO DO NASCIMENTO PAULA",
+      "Data": 2017,
+      "Orientador": "Nilda Silva de Oliveira",
+      "Palavras-chave": "Santo Antônio. Estampas. Imagético. Azulejos. Casas. Moda.",
+      "Resumo": "A cidade de Salvador – BA apresenta grande quantidade de referências culturais dos povos que compõem esse país, mas infelizmente esse acervo é pouco explorado e exaltado pela sua população. Esse trabalho focou em um estudo imagético baseado na metodologia e pesquisa de Flavio Anthero, tendo como objetivo observar os azulejos das casas do Santo Antônio Além do Carmo, bairro da cidade de Salvador, que abriga uma vasta e diversificada formas de manifestações culturais pouco conhecidas pela população soteropolitana. As imagens coletadas foram transformadas em estampas, aplicadas a roupas com uma modelagem sem definição de gênero (conceito contemporâneo), o que nos fez retomar o histórico conceitual de Moda para entendermos o seu papel na identidade e costumes da sociedade. O processo resultou numa coleção de 5 (cinco) estampas, com grande variação de aplicabilidade; também um ensaio fotográfico, com o intuito de suprir demandas da sociedade, considerando o novo e o histórico.",
+      "Vertente do Design (Keywords)": "Design de Moda"
+    },
+    {
+      "Título": "A atividade do Design aplicada na formação dos professores da disciplina de artes: como o pensamento utilizado na atividade do design pode auxiliar os profissionais de educação de artes.",
+      "Autor": "Rebeca Araujo Paixão",
+      "Data": 2017,
+      "Orientador": " Suzi Mariño",
+      "Palavras-chave": "Design Educacional; Arte-educação; Design Emocional; Ensino-aprendizagem",
+      "Resumo": "Este trabalho tem como objetivo apresentar a possibilidade da utilização do Design como uma ferramenta pedagógica que auxilie professores da área de artes de forma que possibilite uma melhora na didática e desenvolvimento da disciplina e aprendizagem do aluno. Para isso a pesquisa foi delimitada em mostrar a importância da arte na educação e desenvolvimento do indivíduo e da aprendizagem, a forma como o design educacional pode auxiliar num melhor ensino-aprendizagem através do desenvolvimento do pensamento utilizado na atividade do design e como o design emocional pode ser aplicado na educação e servir como uma ferramenta que potencialize o ensino-aprendizagem. A busca por ferramentas pedagógicas que auxiliem no aperfeiçoamento do ensino-aprendizagem tem sido constante. Núcleos de pesquisa em arquiteturas pedagógicas dedicam-se a desenvolver projetos que levem a uma reinvenção da educação e processos pedagógicos. Apesar do design na educação ser algo novo no Brasil, em outros países já é pesquisado e até mesmo aplicado como na Inglaterra onde o design já faz parte de algumas disciplinas. Para compreensão do caso estudado e alcance dos objetivos da pesquisa desenvolveu-se buscas e investigações acerca de tudo que relacionava-se ao problema finalizando com a construção de recomendações a professores da disciplina de artes aplicando o Design Educacional em prol de levar a uma reflexão da didática trabalhada e dos métodos utilizados na disciplina com o objetivo de facilitar o processo de ensino-aprendizagem, levantando-se parâmetros e características necessários ao professor. Tais pesquisas partiram com base em metodologias de projeto em design onde a partir do conhecimento e estudo do problema pode-se chegar a solução.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "A IMPORTANCIA DA APARENCIA (requisito estetico; funcoes simbolica e estetica) NA SELEcaO DE UM PRODUTO PELOS USUaRIOS: ESTUDO COMPARATIVO DA APAReNCIA DAS BICICLETAS MOUNTAIN BIKE E DE TRANSPORTE",
+      "Autor": "PAULO HENRIQUE SILVA, RUTH SANTOS",
+      "Data": 2017,
+      "Orientador": " Suzi Mariño",
+      "Palavras-chave": "Ergonomia; Produto; Design Emocional; Aparência",
+      "Resumo": "Esta pesquisa tem por objetivo mostrar o estudo comparativo das bicicletas Mountain Bike e de transporte, tendo como base o experimento realizado por MariñoPequini (2005) onde foi avaliado os níveis de dor,desconforto considerando a postura do tronco e o ajuste do selim e assim encontrar a relação do usuário com o produto afim de definir parâmetros de usabilidade entre ambos. Esses estudos resultarão na elaboração de pesquisa para através da opinião dos usuários investigar a importância da aparência (requisito estético,simbólico) durante a seleção dos produtos. A partir disso, objetiva-se avaliar de acordo com os requisitos estéticos; função estética e nível visceral o comportamento dos usuários na escolha de um produto, enfatizando a importância desses aspectos no design de produtos.",
+      "Vertente do Design (Keywords)": "Design de Produto"
+    },
+    {
+      "Título": "A IMPORTÂNCIA DA ARTE-EDUCAÇÃO NA FORMAÇÃO DO INDIVÍDUO: RECOMENDAÇÕES PARA O DESENVOLVIMENTO DE PERSONAGENS DE ANIMAÇÕES MÚLTIPLO ÉTNICO-RACIAL COMO ELEMENTO POTENCIALIZADOR NO PROCESSO DE ENSINO-APRENDIZAGEM DA ARTE",
+      "Autor": "Daiane Souza Favero; , Jéssica Menezes de Araújo dos Santos; Luís Antônio Azevedo Nascimento",
+      "Data": 2017,
+      "Orientador": " Suzi Mariño",
+      "Palavras-chave": "Arte-educação; Animações no Ensino; Caracteristicas Étnicoraciais Brasileiras; Concepção de Personagens; Design Emocional",
+      "Resumo": "Este trabalho consiste em abordar a importância da arte-educação e suas\ncontribuições para a formação do indivíduo, com o propósito de gerar\nrecomendações para a concepção de personagens que considere a\nmultiplicidade das características étnico-raciais brasileiras apoiadas em\nconceitos do Design Emocional, para animações que contribuam para o ensino\nda arte. A partir deste objetivo buscamos compreender como o ensino da arte\npossibilita a construção de conhecimento, e em seguida investigamos como a\nanimação pode potencializar o seu ensino-aprendizagem. O percurso teórico foi\nconcebido a partir de levantamento bibliográfico de conteúdos acerca da arteeducação,\na fim de evidenciar a importância desta para a formação do indivíduo,\ne a respeito do Design Emocional para entender o processo de interação\nemocional que ocorre entre os usuários,alunos com personagens de animações.\nDessa forma, abordamos diretrizes que auxiliam na elaboração de animações\neducacionais e métodos de concepção de personagens, e propomos um banco\nde características fenotípicas étnico-raciais da população brasileira, a partir da\nconcepção e realização de uma pesquisa imagética de perfis enquadrados nas\nraças estabelecidas pelo IBGE. Por fim, concluímos com recomendações para\nconcepção de personagens com característica étnicas-raciais, com o propósito\nde utilizá-las em animações que potencializam o ensino da arte.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "CONEXO - A publicização da nomofobia através das mídias sociais",
+      "Autor": "Bianca Lordelo",
+      "Data": 2017,
+      "Orientador": null,
+      "Palavras-chave": "Nomofobia; Audiovisual; Design; Site",
+      "Resumo": "Os avanços tecnológicos provocaram muitas em muitas áreas ligadas à vida humana, trazendo inúmeros benefícios. A evolução do telefone celular para o smartphone foi uma delas. A rotina hoje, torna-se muito mais prática com a ajuda do aparelho. No entanto, apesar dos benefícios, a inserção dos smartphones no dia-a-dia, bem como aparelhos semelhantes, fizeram surgir uma nova patologia ligada ao uso abusivo dos mesmos: a nomofobia. Apesar da intensidade e proporção que a patologia tomou, a nomofobia é pouco notada e discutida na sociedade.\nDeste modo, o presente projeto discorre sobre a importância de notabilizar a nomofobia, investigando conceitos e teorias inerentes a questão. A partir de fundamentação teórica, análises, observações e outros meios de pesquisa, tem-se como principal propósito do projeto produzir um conteúdo audiovisual e um ambiente digital a fim de notabilizar e fornecer informações sobre a patologia. Espera-se que, além de visibilidade, este projeto contribua para a discussão em meio acadêmico e social acerca da nomofobia e também para a catalogação da mesma no Manual Diagnóstico Estatístico de Transtornos Mentais.",
+      "Vertente do Design (Keywords)": "Design Audiovisual"
+    },
+    {
+      "Título": "Videoinstalacao Ruptura",
+      "Autor": "Espíndola, Nicole Gomes",
+      "Data": 2018,
+      "Orientador": "Antônio Ferreira da Silva Neto",
+      "Palavras-chave": "Videoinstalação; Arte; Ansiedade; Depressão",
+      "Resumo": "Esta Atividade de Conclusão de Curso sugere um trabalho de videoinstalação capaz de despertar algumas reflexões sobre perturbações geradas pela ansiedade e pela depressão, por meio de uma mostra no primeiro semestre de 2018 no Campus I da Universidade do Estado da Bahia na cidade de Salvador. A temática retratada na exposição busca um diálogo por intermédio de peças de vídeo, desenhos, pinturas, escritas e fotografias, que atuam como expressões das desordens sofridas em crises de ansiedade e depressão. A videoinstalação Ruptura convida os visitantes a um percurso próximo a situações inquietantes e aflitivas vivenciadas pela provocação da angústia, por intermédio de uma produção audiovisual internalizando possibilidade de convivência, compreensão e experimentação acerca de um indivíduo transtornado com suas próprias crises psíquicas. O objetivo desta produção é criar um ambiente imersivo utilizando ferramentas multimídia, recursos visuais e emoções autorreferentes por matéria prima, para arriscar uma potente sensibilização sobre transtornos de ansiedade e depressão. Adotou-se a metodologia projetual organizada em três fases, nas quais a pesquisa e a compreensão das referências teóricas definem o ponto de partida, tendo o planejamento e o desenvolvimento de materiais organizados na segunda fase e, finalmente, a execução estrutural da instalação e sua exibição, situadas na terceira e última fase metodológica. Espera-se que este projeto venha a gerar, além do fluxo subjetivo inerente à ideia de um fazer artístico, uma oportunidade de sensibilização e abertura de diálogos acerca das abordagens, sobretudo uma bela motivação para a discussão no ambiente universitário sobre o tema. Dessa forma, esta proposta de videoinstalação, exposta em um âmbito acadêmico reunindo arte e psicanálise com plena liberdade de expressão, reúne elementos para oferecer ao corpo docente, discente e demais visitantes, uma imersão densa e sensível, dinâmica e pertinente.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "Modelagem de ambientes 3D usando programas gratuitos",
+      "Autor": "Andrey Miranda Almeida SAntos",
+      "Data": 2018,
+      "Orientador": "Josemeire Machado Dias",
+      "Palavras-chave": "Modelagem 3D; Software Livre; Software Gratuito",
+      "Resumo": "A modelagem 3D é uma tecnologia que pode auxiliar o aprendizado do Design, da pré-visualização de produtos, simulação de materiais, tecidos, fluídos, criação de videojogos interativos, composições visuais e maquetes eletrônicas. Embora seja cada vez mais popular o uso desta tecnologia, estudá-la e aprendê-la no curso de Design de instituições públicas de ensino superior não é uma tarefa fácil. Alguns fatores como o custo das licenças de uso para programas comerciais necessários à realização das aulas e a própria existência de laboratórios com computadores que tenham hardware adequado à utilização dos programas são apenas algumas das dificuldades observadas. Diante desta situação, este trabalho mostra que a combinação de recursos gratuitos, criados por indivíduos ou de grupos de profissionais, pode ser utilizada para facilitar o aprendizado desta tecnologia no Curso de Design da Universidade do Estado da Bahia. Para demonstrar algumas possibilidades destes recursos e tecnologias, criei um modelo 3D do prédio 14 do Campus I, da Universidade do Estado da Bahia - UNEB, principal prédio do Curso de Design.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "Game design e aplicação do design emocional em jogos digitais",
+      "Autor": "Maryana Santana de Jesus",
+      "Data": 2019,
+      "Orientador": "Pereira Filipe Tiago Lima Silveira Carina Santos",
+      "Palavras-chave": "Educação Ambiental; Jogos Digitais; Game Design; Design Emocional; Entretenimento; Amazônia.",
+      "Resumo": "Os aspectos de imersão, simulação e interação caracterizam os jogos digitais enquanto aparatos capazes de sensibilizar emocionalmente e criar vias de acesso e reflexão sobre conteúdos diversos, inclusive problemas reais que a sociedade contemporânea enfrenta, a exemplo da crise ambiental, tratada neste projeto. Considerando essa potencialidade de sensibilização através dos jogos digitais, o presente trabalho consiste no estudo do design emocional enquanto estratégia para o desenvolvimento conceitual do Atairu, um j ogo digital com fins de entretenimento e intervenção social. Objetiva-se estabelecer, no campo teórico, uma relação entre o design emocional, o game design e educação ambiental, bem como no campo prático, com o desenvolvimento do conceito do projeto do jogo digital acima citado.",
+      "Vertente do Design (Keywords)": "Game Design"
+    },
+    {
+      "Título": "O protagonismo da mulher negra nos jogos digitais: uma análise iconográfica",
+      "Autor": "Beatriz Ramos da Silva",
+      "Data": 2020,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Iconografia; Jogos Digitais; Mulher Negra; Protagonistas Negras",
+      "Resumo": "Os videogames desempenham um papel importante de disseminação de informações, ideias e opiniões, devido a sua natural propagação nos meios virtuais. Contendo suas narrativas visuais, constroem perspectivas e conceitos de acordo com padrões originados a partir de um grupo social. A presente pesquisa faz foco no protagonismo feminino nos jogos digitais, bem como a manifestação de personagens negras nesta situação. Tendo como objeto personagens e games e através de evidências empíricas foi notada a baixa frequência de mulheres negras como heroínas em jogos single player. Para a fundamentação do tema, foram estudadas a história da narrativa predominante no ocidente, teorias sobre a influência do inconsciente coletivo e a jornada do herói, bem como a diferença entre os arquétipos e estereótipos focados nos videogames. Diante disso, buscou-se identificar, através do método iconográfico, os atributos de heroínas negras e brancas selecionadas para encontrar diferenças entre raça e gênero após uma análise iconográfica. Como resultado desta análise, foram identificados fatores que caracterizam a inserção ou a inviabilização da mulher negra como personagem principal. Para as conclusões, estudos sobre a história da mulher negra na sociedade baseada em Angela Davis colaborou com o entendimento de como as questões socioculturais são refletidas no desenvolvimento de um videogame.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "A influência do design de interface na experiência do usuário em bancos digitais",
+      "Autor": "Scheilla Santana de Azevedo",
+      "Data": 2021,
+      "Orientador": "Josemeire Machado Dias",
+      "Palavras-chave": ":Experiência do usuário; Usabilidade; Interface digital",
+      "Resumo": "O presente projeto dedica-se a abordar a influência do design de interface na experiência do usuário em aplicativos bancários, utilizando conceitos e normas da usabilidade para produtos digitais. O avanço constante das tecnologias trouxe grandes mudanças para o cenário mundial nos últimos anos, seja com a implementação de funcionalidades específicas em sistemas já existentes, seja de forma indireta, influenciando a forma como os indivíduos interagem. Na área financeira, até então considerada como tradicional e burocrática, os incentivos tecnológicos foram vislumbrados de forma gradual e sensível em comparação com outras áreas cuja incorporação da tecnologia representou uma ruptura drástica com um modelo tradicional. A mudança expressiva do segmento financeiro foi notória, entre outros aspectos, pela consolidação das fintechs e bantechs no contexto social, no sentido de atender aos anseios dos usuários insatisfeitos com o modelo de produtos e serviços ofertados, pouco alinhados à nova dinâmica vivenciada pelos clientes. Nessa perspectiva, as novas instituições financeiras passam a colocar o usuário no centro do processo de desenvolvimento para que assim, fosse possível entender as suas necessidades e desenvolver melhores produtos. Partindo dessa premissa, juntamente com o estudo sobre os conceitos de interface, experiência e usabilidade, foi realizada a inspeção da usabilidade com o método da avaliação heurística seguindo critérios de Nielsen no aplicativo da bantech Digio, o que constituiu um dos objetivos específicos do projeto.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "A história em quadrinhos sua gênese, forma e conteúdo: a investigação do tratamento anatômico dos heróis de Hugo Canuto na construção de uma narrativa sequencial representativa: contos dos orixás",
+      "Autor": "Manuela de Jesus dos Santos",
+      "Data": 2021,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Histórias em Quadrinho; Design de Personagem; Iconografia; Resentação Imagética; Contos dos Orixás; Hugo Canuto",
+      "Resumo": "Abordamos neste trabalho a forma de expressão gráfica História em Quadrinhos, seus primórdios e principais desdobramentos no Brasil. Por serem ferramentas visuais com características próprias, variados gêneros e estilos, contribuem na formação de conceitos e valores do indivíduo, atuando como ferramenta pedagógica nos seus leitores. A partir disso, verificamos no design de personagem, uma das principais etapas no processo de construção das histórias em quadrinhos, que além de responsáveis pela dinâmica da narrativa, é a representação gráfica de um determinado conceito. Por tanto, nesta pesquisa investigamos as questões gráfico anatômicas aplicadas nos personagens do gênero super-heróis americanos, suas questões arquetípicas e influência no imaginário coletivo. Neste sentido, tomamos como objeto de análise a obra “Contos dos Orixás”, idealizada por Hugo Canuto, artista brasileiro cuja obra apresenta uma narrativa sequencial no formato graphic novel, com personagens super-heróis inspirados nas entidades religiosas de matriz africana. Desta forma, através do método iconográfico propomos uma análise comparativa a fim de verificar a similaridade do estilo de desenho gráfico-anatômico aplicados na representação imagética nos super-heróis de Canuto com os dos comics book americanos, mais precisamente com as produções da editora Marvel Comics.",
+      "Vertente do Design (Keywords)": "Character Design"
+    },
+    {
+      "Título": "Pantera Negra: o negro como protagonista de sua própria história",
+      "Autor": "Tiago Calheiros Silva",
+      "Data": 2021,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Representatividade; Representação; Quadrinhos; Estereotipo; Negro; Afrocentralidade",
+      "Resumo": "Este trabalho propõe analisar e estudar a representação do super-herói negro nas revistas em quadrinhos. Tomando como objeto de estudo do personagem Pantera Negra, da Marvel Comics, uma das maiores empresas de quadrinhos do mercado mundial, usando como base teórica o conceito de afrocentralidade. Para isso será utilizada a análise iconográfica enquanto método, tomando como base a definição do historiador da arte alemão Erwin Panofsky. Tal processo consiste em analisar a temática e os significados imagéticos, utilizados nas representações do super-herói Pantera Negra e suas mudanças no decorrer do tempo, buscando entender o desenvolvimento do personagem como símbolo de representatividade negra.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "A gênese da imagem da mulher negra brasileira: uma análise de personagens negras das histórias em quadrinhos dos almanaques do o tico-tico (1918 - 1939)",
+      "Autor": "Vanessa do Espírito Santo Oliveira",
+      "Data": 2021,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "História em quadrinho; Design de personagem; Arquétipo; Iconografia; Mulher negra brasileira",
+      "Resumo": "Este presente trabalho de conclusão de curso objetiva analisar iconograficamente a representação imagética de personagens negras das histórias em quadrinhos do Almanaque O Tico-Tico, entre os anos 1918 e 1939, elucidando a influência negativa que veículos de comunicação, como revistas impressas de sucesso do século XX, potencializam com a disseminação de imagens racistas e misóginas. As imagens analisadas reforçam e constroem o papel social inferior e subalterno destinado a atores sociais considerados periféricos e de menor importância, tendo em vista a função de permear o imaginário coletivo da sociedade brasileira em grande escala e por longas décadas, condições estabelecidas em favor de uma lógica de dominação econômico-política que têm como alvo o controle social e civilizatório de populações periféricas e subjugadas, com estratificações claras em relação à raça, classe, gênero e sexualidade.",
+      "Vertente do Design (Keywords)": "Character Design"
+    },
+    {
+      "Título": "Re-modele: moda sustentável aplicativo para comercialização, reutilização e doações de roupas em Salvador",
+      "Autor": "Iasmym Ferreira Santos",
+      "Data": 2022,
+      "Orientador": "Josemeire Machado Dias",
+      "Palavras-chave": "Aplicativo; Consumo Consciente; Moda Sustentável; Brechós",
+      "Resumo": "Este trabalho de conclusão de curso se trata de um projeto de desenvolvimento das interfaces de um protótipo de aplicativo, que tem como objetivo o desenvolvimento de interface direcionado a comercialização, reutilização e doações de roupas a partir dos princípios da Moda Sustentável, o qual ajudará as pessoas que tem brechós ou interesse em doar e reutilizar peças de roupas, tendo assim um consumo consciente e Sustentável no mundo da moda. O processo metodológico foi delimitado por dois momentos: o primeiro se refere ao aprofundamento do problema, através de revisões bibliográficas e análise de trabalhos similares; o segundo momento trata-se da aplicação da metodologia Design Thinking que é composta por cinco etapas: empatia, definição, ideação, prototipação e teste. Na etapa de empatia, que é o processo centrado no usuário, para imergir, engajar e observar o problema, já na etapa de definição é onde apresenta um foco do problema ou ponto de vista. Na etapa de ideação é onde gera as ideias, exploras soluções, para em seguida, na etapa de prototipagem, definir os fluxos de navegação, desenvolver os wireframes e telas. Por fim, na etapa de teste receber os feedbacks. Ao longo de todo o processo, foram aplicados conhecimentos de design gráfico e de design de interfaces.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "A intencionalidade da comunicação visual na campanha eleitoral do candidato Jair Messias Bolsonaro",
+      "Autor": "Fabiana Luz Lobo de Sousa",
+      "Data": 2022,
+      "Orientador": "Rodrigo Luz Santos",
+      "Palavras-chave": "Design; Comunicação visual; Marketing político; Campanha presidencial; Política; Estratégias de Comunicação.",
+      "Resumo": "o contexto social que norteia o problema desta pesquisa, a partir da linha metodológica de Barbosa Filho (2009), mais adiante, através de dados bibliográficos, traremos ao conhecimento, teorias e argumentos para validar a importância desse trabalho nos campos de atuação da comunicação visual e sua influência no cenário político nacional, seguidos da análise técnica de peças da campanha sob a perspectiva metodológica de Panofsky (2007), por fim, estes autores trarão suas percepções e conclusões a respeito do objeto dessa monografia.",
+      "Vertente do Design (Keywords)": "Design Estratégico"
+    },
+    {
+      "Título": "Design estratégico e o instagram profissional: uma abordagem inicial sobre empreendimento on-line",
+      "Autor": "Juliana Teixeira Mota",
+      "Data": 2022,
+      "Orientador": "Nilda Silva de Oliveira",
+      "Palavras-chave": "Design estratégico; Empreendimento On-line; Instagram Profissional.",
+      "Resumo": "De acordo com CETIC 78% das empresas do Brasil estão presentes nas redes sociais, mesmo as empresas com existência física, 70% usam a Internet para fazer suas compras e 57% suas vendas. Com o advento da pandemia foi observado o uso massivo do Instagram não só por jovens e adultos, como por empresas, passando a ser considerada como fonte rentável, pois a plataforma até então garante a propaganda gratuita dos produtos e serviços por meio de compartilhamento das imagens dos mesmos. A eficiência da interatividade com consumidor e ferramentas que auxiliam o usuário, abriu portas ao segmento profissional e hoje tem-se a plataforma do Instagram Profissional. Este trabalho buscou compreender o desenvolvimento de empresas no Instagram e sua interlocução com o Design Estratégico, adotando-se a metodologia de estudo de caso para análise das empresas MAROLA, MOTORA e TIB BARRETO. A análise dos dados por meio do método SWOT (FOFA) permitiu identificar o quanto o uso do Design Estratégico impacta no desempenho e otimização nas ações da gestão dos empreendimentos on-line. Espera-se que os resultados obtidos possibilitem aos interessados em ingressar no universo do Instagram Profissional a compreensão da importância dos critérios adotados pelo Design Estratégico aos ingressantes no mundo virtual de negócios por meio de uma plataforma considerada como rede social.",
+      "Vertente do Design (Keywords)": "Design Estratégico"
+    },
+    {
+      "Título": "Interface de aplicativo de apoio para terapias cognitivo-comportamentais para auxiliar no tratamento de transtornos de ansiedade",
+      "Autor": "Fábio Neves Conceição",
+      "Data": 2022,
+      "Orientador": "Djalma Fiuza Almeida",
+      "Palavras-chave": "Interfaces de aplicativo; Terapias cognitivas; Transtornos de ansiedade",
+      "Resumo": "A ideia de desenvolver esse projeto, surgiu a partir do momento em que precisei apresentar relatórios semanais registrando comportamentos e situações cotidianas para uma prévia avaliação do psicólogo Mário Cesar Rosário dos Santos (CRP 03,19384) que me acompanhou durante o período de 10 (dez) meses no ano de 2021, com o objetivo de tratar uma situação patológica de ansiedade de grau leve. As sessões inicialmente se desenvolviam através de diálogo direto e sem registros de informações diárias a fim de conhecer melhor a vida pregressa do paciente em questão, que na situação era eu mesmo.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "Estereótipos de genêro e inteligência artificial: uma análise sobre como as práticas de consumo de conteúdo no Youtube e os sistemas de recomendação modelam a visibilidade do debate na plataforma",
+      "Autor": "Natalie Aguiar Suarez",
+      "Data": 2022,
+      "Orientador": "Elias Cunha Bitencourt",
+      "Palavras-chave": "Sistemas de recomendação; Youtube; Inteligência artificial; Assistentes virtuais; Estereótipos de gênero; Tecnologia",
+      "Resumo": "Observando o fato de que a maioria dos assistentes de voz pessoais são representados pelo gênero feminino, performando comportamentos associados a passividade e tolerância diante de assédios e insultos dos usuários, foi realizada esta pesquisa para compreender o que impulsiona esse padrão de construção dos dispositivos e como o debate se modela na plataforma do Youtube a partir da análise das práticas de consumo e dos sistemas de recomendação de vídeos. A plataforma foi escolhida por não terem sido encontrados registros de abordagens na literatura de embasamento, além do entendimento da importância social do Youtube na construção de debates e pensamentos com impacto social, já que os valores são co-criados entre a rede e os usuários a partir da postagem e do consumo de conteúdo. O problema de pesquisa consiste em entender como as práticas de consumo e os sistemas de recomendação modelam a visibilidade do debate de gênero e inteligência artificial na plataforma e a metodologia utilizada partiu da análise e exploração de uma rede de recomendação de vídeos encontrada com palavras-chave associadas ao tema de gênero e IA. A percepção de que a visibilidade do debate é comprometida pela associação entre o comportamento da audiência e o modelo de recomendação de conteúdo ficou evidente, gerando a reflexão sobre como a ação de algoritmos em sistemas recomendação do Youtube podem exercer papel ativo na modelagem de imaginários e agendas sobre o tema.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "Branding para instituição de ensino de médio porte: projeto de identidade visual corporativa para o instituto presbiteriano de educação (Piritiba-Ba)",
+      "Autor": "Fernando Oliveira Aragão Lopes Reis",
+      "Data": 2023,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Design; Branding; Identidade Visual; Manual de Identidade Visual; Marca; Escola",
+      "Resumo": "O presente projeto teve como objetivo a criação de uma Identidade Visual Corporativa para o Instituto Presbiteriano de Educação, localizado à cidade de Piritiba- BA. O trabalho buscou suprir carências relativas à Identidade Visual e à gestão de marca da instituição observadas em momento preliminar. O método de investigação foi uma pesquisa qualitativa-quantitativa, a coleta de dados ocorreu via questionário com análise descritiva dos dados. Com base na análise das informações coletadas via matriz Ansoff, delimitou-se o perfil organizacional da instituição e estabeleceu-se um plano de ação voltado à manutenção da marca que culminou no projeto de um Manual de Identidade Visual corporativa para atender adequadamente às necessidades da escola.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "O design de moda baiano contemporâneo e a formação identitária do indivíduo negro, a partir das referências ancestrais.",
+      "Autor": "Keila Gondim da Silva Conceição",
+      "Data": 2023,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Bahia; Design de Superfície; Joia crioula; Pano da costa.",
+      "Resumo": "A escravização dos povos negros tendo como justificativa a superioridade branca foi uma grande falácia para satisfazer os desejos do mercantilismo e explorar povos diferentes (étnico e racialmente) no século XV. Sabe-se que muitos povos africanos que foram escravizados possuíam riqueza e um grau de evolução tecnológica equivalente ou superior aos portugueses. No entanto, apesar das atrocidades físicas e psicológicas e diversas imposições culturais e religiosas, vários mecanismos foram utilizados pelos negros escravizados para se manterem firmes e resistirem contra o sistema colonial escravista. Essas formas de resistência e de perpetuação da própria vida e cultura validados pelos negros que foram forçosamente escravizados são elementos importantes no sentido cultural e, sobretudo, para disseminar valores tangíveis e intangíveis.Entendendo e concebendo a relevância de discernir e discutir esses acontecimentos, esta pesquisa tem como objetivo principal identificar quais foram os elementos africanos introduzidos no Brasil, quais objetos foram ressignificados e atribuídos princípios e quais foram as primeiras produções dos africanos e seus descendentes no nosso país. Intenta-se ainda, identificar o pano da Costa como o primeiro tecido de origem africana a cobrir os corpos negros no Brasil, conferindo sua importância dentro das religiões de matrizes africanas. É também, objetivo deste trabalho, conferir Joias Crioulas, consideradas os primeiros elementos afro-brasileiro ainda produzido na colônia, se opondo aos padrões de joias europeu, bem como verificar as contribuições dos blocos afros baianosna construção da estética negra dentro do design de superfície desenvolvida por designers baianos.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "Kanguru: aplicativo para atlética do DCET da Universidade do Estado da Bahia - UNEB",
+      "Autor": "Mayana Santos do Nascimento",
+      "Data": 2023,
+      "Orientador": "Josemeire Machado Dias",
+      "Palavras-chave": "Redesign de logo; Protótipo navegável; Atlética Acadêmica",
+      "Resumo": "O presente trabalho de conclusão de curso consiste na elaboração do redesign de logo e concepção de um protótipo navegável de aplicativo móvel para Associação Atlética Acadêmica do DCET (Departamento de Ciências Exatas e da Terra) da UNEB, com o objetivo de elaborar uma ferramenta que otimize a relação da atlética com os estudantes universitários. No processo metodológico foi realizado o aprofundamento do problema, através de revisões bibliográficas, e para entender melhor o contexto foi realizada a análise de similares. A estratégia para projetar o aplicativo Kanguru foi baseada na metodologia de J. J. Garret (2011), que consiste em cinco planos: estratégia, escopo, estrutura, esqueleto e superfície.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "Análise da imagem de peças de marketing: Os cartazes dos filmes da franquia Marvel.",
+      "Autor": "Gabriela Roriz ;Tiago Santos",
+      "Data": 2023,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Iconografia; Vingadores; Marvel; Cartazes",
+      "Resumo": "A presente pesquisa tem como objetivo analisar a iconografia presente nos cartazes dos filmes da franquia Marvel (2008-2023). Além disso, busca-se destacar a importância histórica da Marvel e o poder visual desses cartazes. O estudo é baseado na coleta de informações diretamente dos próprios cartazes, utilizando-os como guia para análise de elementos como tipografia, paletas cromáticas, forma, elementos gráficos, entre outros. Por fim, o estudo busca proporcionar uma compreensão mais profunda por meio da análise dos cartazes, explorando os motivos que levaram à ordem e posição de cada elemento gráfico presente nas peças, e culmina em uma conclusão.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "Desenvolvimento do site do curso de design na uneb: uma experiência colaborativa com alunos e professores do curso.",
+      "Autor": "Breno Palmeira de Britto Lyra",
+      "Data": 2023,
+      "Orientador": "Josemeire Machado Dias",
+      "Palavras-chave": "Design de Interfaces Digitais; Design Emocional; Experiência do usuário",
+      "Resumo": "O presente trabalho de conclusão de curso consiste na concepção de um protótipo para um portal de informações do curso de Design na Universidade do Estado da Bahia, com o objetivo de facilitar a veiculação das informações sobre o curso de Design e as suas possibilidades, bem como formar uma comunidade acadêmica mais informada e com mais opções. Para esse projeto, foi aplicada a metodologia do Diamante Duplo, com suas quatro etapas: descobrir, definir, elaborar e entregar. O processo se deu através da pesquisa das dores e entendimento do problema, benchmarking, levantamento e compilação de dados para insights, criação de wireframes e telas em alta fidelidade. Nesse projeto, surgiu a necessidade de aplicar conhecimentos de design de experiência do usuário, design de interfaces e design emocional. Assim, apresentamos como resultados da pesquisa um protótipo de um portal de informações sobre o curso de Design na Universidade do Estado da Bahia, levando em conta as necessidades mapeadas com a comunidade de alunos.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "A comunicação visual como agente transformador da comunicação organizacional",
+      "Autor": "Emerson Pinho Moreira de Souza",
+      "Data": 2023,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Comunicação Organizacional; Comunicação Visual; Expressão Visual",
+      "Resumo": "Este trabalho tem como propósito compreender a comunicação visual como agente transformador da comunicação organizacional e ressaltar sua relevância para alcançar eficácia no processo comunicativo. Para isso, adotou-se o método hipotético-dedutivo, por meio de uma pesquisa bibliográfica, a fim de compreender a evolução da comunicação visual ao longo do tempo e suas implicações na contemporaneidade. Essa abordagem possibilitou uma análise abrangente do papel da comunicação visual nas organizações. A pesquisa iniciou explorando as origens da expressão visual humana, desde as representações pictóricas em cavernas até o advento da escrita e da alfabetização, os quais conferiram uma importância crescente ao aspecto visual na comunicação. Compreendeu-se que a criação da fotografia e a disseminação do cinema ampliaram o alcance do público e estimularam ainda mais a produção visual. Além disso, a Revolução Industrial e as técnicas de reprodução em massa impulsionaram a visualização em larga escala, unindo o design gráfico, a comunicação organizacional e a publicidade através do uso desses recursos visuais. A pesquisa também abordou a importância da comunicação organizacional integrada e como a expressão visual pode contribuir para cada uma de suas áreas. Adicionalmente, discutiram-se os desafios enfrentados pela comunicação organizacional contemporânea, que valoriza a interação social e encara uma alta demanda e uma competição intensa em certos segmentos, juntamente com a escassez de profissionais qualificados. Em síntese, este estudo enfatiza a necessidade de uma comunicação visual eficiente nas organizações para assegurar a geração de valor intangível da marca.",
+      "Vertente do Design (Keywords)": "Design Estratégico"
+    },
+    {
+      "Título": "Design de personagens em jogos digitais: uma análise sobre a relação entre narrativa, visualidade e character design aplicada ao jogo League of Legends",
+      "Autor": "Breno Ribeiro Morato de Carvalho",
+      "Data": 2024,
+      "Orientador": "Djalma Fiuza Almeida",
+      "Palavras-chave": "Design de personagem; League of Legends; semiótica",
+      "Resumo": "Este trabalho apresenta um estudo e realiza uma análise de design de personagens em jogos digitais, com ênfase na interação entre narrativa, visualidade e design de personagens no jogo League of Legends. Busca-se neste um entendimento acerca dos paradigmas predominantemente adotados pela indústria de jogos na criação de personagens, destacando padrões de execução frequentemente desalinhados com o aspecto narrativo desses designs. A pesquisa conta com um levantamento histórico acerca da natureza narrativa da produção visual, que elucida a evolução dos signos enquanto elementos centrais para o entendimento das relações entre narrativa e design. A partir de uma análise detalhada e multidisciplinar de três personagens selecionados, fundamentado, entre outras abordagens, na teoria semiótica de Peirce, o estudo estabelece conexões contextuais que consideram o quadrinômio de fatores sociais, tecnológicos, culturais e temporais, com o aprofundamento dos resultados visando contribuir para a compreensão sobre como a narrativa e o design visual podem convergir de forma eficaz no desenvolvimento de personagens, promovendo uma integração mais orgânica entre estética e narrativa no contexto de jogos digitais.",
+      "Vertente do Design (Keywords)": "Character Design"
+    },
+    {
+      "Título": "Design de superfície e identidade local: projeto de estamparia em tecido",
+      "Autor": "Maicon da Luz Bomfim",
+      "Data": 2024,
+      "Orientador": "Djalma Fiuza Almeida",
+      "Palavras-chave": "Estampa; Design; Cultura",
+      "Resumo": "Este trabalho descreve um projeto de desenvolvimento de uma estamparia para tecidos que referencia elementos histórico-culturais da cidade de Valença, Bahia. O objetivo central deste projeto é apresentar um produto de design que busca valorizar a cultura do território de identidade do Baixo Sul. Para seu desenvolvimento, foi referenciada a metodologia de Bruno Munari (1998), esta pesquisa possibilitou uma exploração criativa ampla, permitindo a experimentação de diferentes tipos de tecidos, cores, elementos e texturas. Como resultado dessa abordagem é apresentada uma estampa que busca a preservação e celebração das raízes culturais da região. Este estudo contribui para a compreensão da intersecção entre design, cultura e identidade regional, enfatizando a importância do resgate e incorporação de elementos culturais em práticas de design para a promoção da diversidade e da valorização cultural.",
+      "Vertente do Design (Keywords)": "Design de Produto"
+    },
+    {
+      "Título": "Design estratégico e gestão de marca para influenciadores digitais",
+      "Autor": "Claudia Ikeda Seger",
+      "Data": 2024,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Design estratégico; Influenciadores digitais; Planejamento estratégico",
+      "Resumo": "A evolução das tecnologias de informação e comunicação, associadas à massificação do uso da internet, propiciaram o surgimento de uma organização nativa do ambiente virtual: os criadores de conteúdo. Esses indivíduos não só competem com a mídia tradicional, criando e divulgando suas próprias produções, como se destacam enquanto entes que intermediam a relação entre grandes marcas e as audiências que elas pretendem atingir. Com base nessa observação, esta pesquisa tem como objetivo geral, analisar o papel da gestão de marca, através do design estratégico, na gestão da carreira do influenciador digital. Dado a natureza emergente do tema, foi necessário realizar uma pesquisa exploratória através de uma revisão bibliográfica sistemática, abrangendo os conceitos de organização, comunicação organizacional, marca, planejamento estratégico, gestão de marca e design estratégico, com o intuito de estabelecer uma conexão entre esses universos teóricos e a prática dos criadores de conteúdo. Ao final da pesquisa, constatou-se que, em um mercado competitivo como a Creator Economy, o design estratégico, aliado à construção e gestão de marca, atua como uma ferramenta capaz de otimizar e perenizar a carreira do criador de conteúdo. Em síntese, adotar um planejamento estratégico, que explore de maneira assertiva os ativos e passivos do brand equity da marca, é vital para a própria sobrevivência e longevidade desse novo tipo de organização.",
+      "Vertente do Design (Keywords)": "Design Estratégico"
+    },
+    {
+      "Título": "O \"Ma\" e a Gestalt: uma análise em filmes do Studio Ghibli",
+      "Autor": "Tarcísio Alves da Silva Barros",
+      "Data": 2024,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Studio Ghibli; Gestalt; Animação",
+      "Resumo": "Este trabalho investiga a presença e o uso do “Ma” e das leis da Gestalt como ferramentas essenciais para a experiência estética da cinematografia do Studio Ghibli. A motivação do trabalho se dá pela grande influência artístico-cultural dos filmes de Hayao Miyazaki, que conseguem traduzir profundidade filosófica e emocional através de diversos aspectos da mídia e pela falta de estudos analíticos sobre Ma sob a perspectiva gestáltica. Procura-se identificar e estudar como a narrativa, a composição visual, o ritmo, o design sonoro e os personagens podem ser analisados em conjunto com as leis da Gestalt para reforçar o vazio como elemento temático. Foi escolhido o método da Teoria Fundamentada, adaptada à análise visual e cinematográfica, em que o filme A Viagem de Chihiro (2001) compôs o caso específico, permitindo utilizar as características, os padrões e os conceitos observados para analisar os filmes dirigidos por Hayao Miyazaki. Foi pontuado que a Gestalt e Ma são utilizados plenamente em sua cinematografia de forma a ditar o ritmo do filme e criar “cenas de respiro”, marcadas pela escassez de diálogos, cortes longos e planos estáticos.",
+      "Vertente do Design (Keywords)": "Design Audiovisual"
+    },
+    {
+      "Título": "A influência dos videogames na sociedade contemporânea",
+      "Autor": "Laura Teresa de Carvalho",
+      "Data": 2024,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Videogames; Sociedade; Gamificação",
+      "Resumo": "A pesquisa bibliográfica em questão tem como objetivo explorar a relação recíproca entre videogames e sociedade nos dias atuais. Por meio de uma investigação, é possível identificar como as narrativas dos jogos frequentemente se inspiram em cenas culturais e como os contextos sociais e políticos reverberam na cultura popular, moldando, assim, nosso cotidiano. Os videogames, que em meio século evoluíram de máquinas acionadas por moedas para experiências de realidade aumentada, são mais do que meros passatempos. Eles atingem a todos, mesmo aqueles que nunca pegaram um joystick, e suas histórias permeiam em inúmeras esferas da vida contemporânea. Ademais, a pesquisa ressalta a presença da gamificação nessas criações. A gamificação, fenômeno que incorpora elementos de design de jogos em aplicativos e atividades cotidianas, é um exemplo de como os videogames podem transcender seus próprios limites e se tornar parte integrante de nossa vida diária. Neste sentido, esta pesquisa não somente descreve a influência dos jogos na sociedade, mas também examina como a sociedade intervém nos jogos em retorno. Com isso, espero contribuir para um entendimento mais profundo e matizado do papel dos videogames na contemporaneidade.",
+      "Vertente do Design (Keywords)": "Game Design"
+    },
+    {
+      "Título": "Comunicação e identidade visual em eventos: a evolução do design gráfico nas olimpíadas de 1986 a 2024",
+      "Autor": "Joale Menezes Correia Santos",
+      "Data": 2024,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Comunicação visual; Design; Olimpíada",
+      "Resumo": "O design desempenha um papel fundamental no desenvolvimento e percepção da comunicação visual em eventos de grande magnitude, assim como se observa nos Jogos Olímpicos. Essa pesquisa, tem como objetivo desenvolver uma análise da linha histórica do Design de Identidade Visual em diferentes edições de verão dos Jogos Olímpicos. A partir dos universos teóricos de design, identidade visual, eventos e olimpíadas, foram desenvolvidas uma pesquisa imagética e uma análise dessas edições, utilizando os princípios da Gestalt apresentadas pelo autor Rudolf Arnheim. Para as análises, uma estrutura de quadro foi criada a fim de identificar os princípios presentes nas peças principais de cada ano, destacando a evolução do design, levando em consideração o contexto histórico, político, socioeconômico e cultural de cada período. Ao fim das análises observou-se que, nos Jogos Olímpicos, desde 1896, a evolução do evento reflete um crescimento na organização e na comunicação visual, com a utilização de recursos tecnológicos e sistemas gráficos cada vez mais sofisticados e aplicáveis. Com isso, demonstra a importância da inserção do design como construtor e difusor de conhecimento e valores, através da comunicação visual que foram inseridos e propagados ao longo do evento.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "As contribuições do designer para projetos instrucionais",
+      "Autor": "Daniela Nascimento dos REis",
+      "Data": 2024,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Design; Design Instrucional; Projetos instrucionais.",
+      "Resumo": "O atual panorama da educação e da pedagogia engloba o uso das Tecnologias da Informação e Comunicação (TIC). Este fenômeno pressupõe métodos de ensino-aprendizagem adequados para sua eficácia, que é alcançado por meio do projeto instrucional, um processo de elaboração de produtos educacionais. Considerando a importância que o designer tem em aperfeiçoar o processo, este tratado visa listar as contribuições do desse profissional em tais projetos. Através da pesquisa bibliográfica e documental nos temas design e design instrucional, a confluência destes universos teóricos e de comentários acerca da produção de um projeto instrucional na prática, esta pesquisa evidencia a prática profissional, a importância e as implicações do designer na área pedagógica.",
+      "Vertente do Design (Keywords)": "Design Instrucional"
+    },
+    {
+      "Título": "William Morris - “A arte feita pelo povo para o povo”",
+      "Autor": "Kayodê Silva Van Gastel",
+      "Data": 2024,
+      "Orientador": "Eudaldo Francisco dos Santos Filho",
+      "Palavras-chave": "Artesanato; Revolução industrial; William Morris",
+      "Resumo": "O processo de divisão do trabalho causado pela Revolução Industrial inglesa provocou radicais alterações no modo de produção de artefatos, degradando e subdividindo as atividades realizadas anteriormente por artesãos independentes, em trabalhos parciais. Como consequência dessas novas dinâmicas emergiu a figura do designer que centralizou a função do projeto dos bens industriais. Tais transformações do trabalho e da tecnologia ainda recebem pouca atenção dentro da historiografia do design gráfico. Com base nessa observação, as contribuições de William Morris nesses dois temas se mostram fundamentais, pioneiro do design e crítico ao modelo de trabalho mecanizado industrial. Sendo assim, esta pesquisa tem como objetivo geral investigar a produção de Morris sobre os impactos da Revolução Industrial no artesanato. Para contextualizar as concepções relacionadas aos universos teóricos, foi necessário realizar uma revisão bibliográfica abrangendo os conceitos de divisão do trabalho, manufatura, máquinas, grande indústria, design e artesanato. Ao final da pesquisa, constatamos que as dinâmicas pronunciadas no capitalismo industrial refletem muitos dos desafios enfrentados globalmente atualmente, o subemprego, a produção desenfreada e a sobrecarga, pautas que se tornam ainda centrais na questão do trabalho, tendo em vista a tendência de alta dos índices de descontentamento com emprego, principalmente entre os mais jovens.",
+      "Vertente do Design (Keywords)": "Design de Produto"
+    },
+    {
+      "Título": "Redesign de marca para associação de bairro ACOPAMEC",
+      "Autor": "Maria Victória Amorim Mota",
+      "Data": 2024,
+      "Orientador": "Djalma Fiuza Almeida",
+      "Palavras-chave": "ACOPAMEC; Identidade visual; Redesign",
+      "Resumo": "O presente projeto se destina ao desenvolvimento da proposta de redesign da marca da Associação das Comunidades Paroquiais de Mata Escura e Calabetão– ACOPAMEC, que se localiza no bairro de Mata Escura em Salvador - BA. Através do redesign da marca pretende-se ter o reconhecimento e a associação da marca à instituição de maneira mais fácil pela população.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "O uso do 3d na apresentação de produtos de moda como estratégia de inovação comercial e comunicação",
+      "Autor": "Alef de Jesus Ramos",
+      "Data": 2025,
+      "Orientador": "Rodrigo Luz Santos",
+      "Palavras-chave": "Modelagem 3d; Realidade aumentada; Design de moda",
+      "Resumo": "A atualização das formas de apresentação na moda é uma demanda crescente diante da saturação dos formatos tradicionais e da transformação digital do consumo. Este trabalho parte da necessidade de explorar ferramentas que aproximem o público do produto de forma mais envolvente e interativa, propondo o uso do 3D como linguagem visual e técnica na comunicação de moda. O objetivo é desenvolver uma proposta prática e conceitual de apresentação de produtos de moda, especialmente calçados, por meio da modelagem tridimensional integrada a recursos de realidade aumentada, como forma de agregar valor simbólico e funcional à experiência do consumidor. Diante de um mercado cada vez mais orientado pela imagem, imersão e customização, a proposta busca oferecer ao setor uma alternativa acessível, criativa e ajustável a diferentes contextos de aplicação. A metodologia adotada possui caráter prático e se estrutura com base em referenciais teóricos do design de produto, moda e experiência do usuário. Apoia-se nos princípios de Baxter (2005) para o desenvolvimento de produtos e nas heurísticas de Nielsen para guiar a usabilidade da aplicação, compondo um percurso descritivo e explicativo. A pesquisa abrange desde a concepção teórica até a prototipagem digital e física do sistema, utilizando ferramentas como Blender, Marvelous Designer e a plataforma 8thWall para criação de filtros interativos. O processo também envolve a construção de uma landing page e de um suporte físico de projeção óptica com pirâmide de acetato, permitindo uma visualização do produto em tempo real. Os resultados esperados incluem a criação de um modelo funcional de apresentação que valorize o design do produto, melhore a comunicação com o consumidor e amplie o apelo comercial da peça. A análise aponta que, ao integrar recursos digitais e físicos em um sistema fluido, a proposta aumenta a percepção de valor, fortalece o vínculo afetivo com o item e posiciona a marca como inovadora no ponto de venda ou nas mídias. Considera-se, portanto, que o projeto oferece uma contribuição concreta tanto para o campo acadêmico quanto para o mercado, ao propor uma solução aplicável, simbólica e atual, capaz de dialogar com os novos hábitos de consumo e com as demandas por experiências mais imersivas e personalizadas no universo da moda.",
+      "Vertente do Design (Keywords)": "Design de Moda"
+    },
+    {
+      "Título": "Lizzy: um aplicativo de compartilhamento de leituras e clube do livro digital.",
+      "Autor": "Beatriz Blanco Guimarães",
+      "Data": 2025,
+      "Orientador": "Josemeire Machado Dias",
+      "Palavras-chave": "UX design; Clube do livro; Aplicativo mobile",
+      "Resumo": "O presente trabalho de conclusão de curso consiste na elaboração de um protótipo navegável de aplicativo móvel de um clube do livro digital, com o objetivo de compartilhar leituras e interagir entre os usuários. A metodologia adotada contemplou a revisão de literatura para fundamentar teoricamente a pesquisa, além da análise de referências similares, com o intuito de contextualizar o problema e identificar abordagens já empregadas em estudos ou projetos correlatos. A metodologia utilizada foi design thinking, seguindo as etapas: empatia, definição, ideação, prototipação e teste.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "Memórias visuais cultura santo-amarense contadas por colagens",
+      "Autor": "Maria Gabriela Braga de Souza Santos",
+      "Data": 2025,
+      "Orientador": "Félix de Souza Neto",
+      "Palavras-chave": "Narrativas visuais; Design gráfico; manifestações culturais; Santo Amaro; colagem",
+      "Resumo": "As expressões culturais que fazem parte de uma comunidade é a identidade daquele local, representa seus valores e visões de mundo. Mas desde que a sociedade se tornou mais conectada, pelo advento da internet, o consumismo evidencia algumas culturas mais que outras. O grande volume de informações ao qual os sujeitos estão expostos nas redes sociais e nos meios de comunicação de massa, associado, em muitos casos, ao comportamento imediatista dos jovens que nascem imersos no ambiente digital, tem revelado uma crescente falta de percepção de valor pela própria história e pela cultura local, manifestada, por exemplo, no pouco aprofundamento ou por vezes até mesmo o esquecimento de tradições Santo Amaro é uma cidade muito rica culturalmente, porém algumas importantes expressões estão deixando de ter tanta visibilidade e reconhecimento com o passar do tempo. Dessa maneira, como o design pode auxiliar na valorização histórica de suas manifestações culturais? Como tornar essas reflexões mais atrativas aos jovens da cidade? A partir da metodologia de Jorge Frascara (2004), o presente projeto busca construir narrativas visuais adotando, como linguagem, a técnica da colagem para representar manifestações culturais santo-amarenses, com o intuito de promover uma aproximação dos jovens com a tradição e, assim, valorizar a cultura local entre esse público.",
+      "Vertente do Design (Keywords)": "Design Gráfico"
+    },
+    {
+      "Título": "Gamificação e taxonomia de bloom no ensino de história: um estudo aplicado ao design de experiências interativas",
+      "Autor": "Pedro Henrique de Jesus Santana",
+      "Data": 2025,
+      "Orientador": "Andrea de Matos Machado",
+      "Palavras-chave": "gamificação; taxonomia de Bloom; ensino de História; guerra de Canudos",
+      "Resumo": "Este trabalho investiga de que modo a integração entre elementos de gamificação e os níveis cognitivos da Taxonomia de Bloom pode subsidiar o design de experiências digitais interativas para o ensino de História, tendo a Guerra de Canudos como estudo de caso. Trata-se de uma pesquisa aplicada, qualitativa, de caráter exploratório-descritivo, fundamentada em revisão bibliográfica sobre gamificação, design instrucional e cognição, seguida da elaboração de um quadro de correspondência entre mecânicas de jogo e objetivos de aprendizagem. O planejamento da gamificação foi estruturado por meio do Gamification Model Canvas, e o protótipo foi desenvolvido em uma plataforma multiplataforma voltada à criação de jogos 2D e 3D, utilizando modelagem 3D e ferramentas de inteligência artificial generativa para a elaboração de scripts e conteúdos narrativos. O público-alvo são alunos do 5.º ao 9.º ano do ensino fundamental de escolas públicas, visando à promoção do engajamento, da acessibilidade e da aprendizagem significativa. Os resultados incluem: a) a identificação e classificação de mecânicas de jogo adequadas a cada nível da Taxonomia de Bloom; b) a implementação de menus, narrativa interativa e desafios alinhados aos seis níveis cognitivos. Embora não tenha sido possível realizar testes com usuários no presente trabalho, prevê-se, em etapas futuras, a aplicação da escala SUS e do checklist SAM como instrumentos de avaliação formativa. O protótipo demonstra potencial para viabilizar, técnica e estrategicamente, o ensino de conteúdos históricos pouco explorados, oferecendo diretrizes replicáveis a designers e educadores interessados na articulação entre gamificação e objetivos cognitivos em recursos digitais.",
+      "Vertente do Design (Keywords)": "Design Instrucional"
+    },
+    {
+      "Título": "Atualização do website da empresa Diálise Comércio e Importação LTDA",
+      "Autor": "Diego Barbosa Mattos",
+      "Data": 2025,
+      "Orientador": "Marcus Vinícius de Sousa Santos",
+      "Palavras-chave": "Internet; Website; Digital; Design; Atualização; Diálise.",
+      "Resumo": "No início do século XXI, a internet passou a fazer parte da vida das pessoas e, atualmente, empresas de diferentes portes utilizam cada vez mais os meios digitais para obter notoriedade e atrair possíveis clientes. Por meio de websites modernos, anúncios em plataformas e redes sociais institucionais, amplia-se a comunicação com o público no ambiente virtual. Nesse cenário competitivo, torna-se imprescindível dispor de uma infraestrutura digital atualizada, eficiente e atrativa. Este trabalho descreve o processo de atualização do website de uma empresa da área de saúde, com foco em oferecer uma plataforma de comunicação clara, objetiva e de fácil atualização, além de fortalecer o posicionamento da marca e apoiar o processo de vendas. Foram aplicadas metodologias como Análise SWOT, as 10 Heurísticas de Nielsen para testes de usabilidade e o Design Thinking, garantindo foco no usuário. Como resultado, o projeto foi bem-sucedido, culminando na publicação de um novo website, mais funcional, responsivo e alinhado às necessidades da empresa e de seus usuários.",
+      "Vertente do Design (Keywords)": "Web Design"
+    },
+    {
+      "Título": "Ponto conforto: design como forma de bem-estar",
+      "Autor": "Fernanda Pinheiro Reis",
+      "Data": 2025,
+      "Orientador": "Rodrigo Luz Santos",
+      "Palavras-chave": "abrigo de ônibus; modularidade; UCD; conforto",
+      "Resumo": "O presente trabalho aborda a carência que a cidade de Salvador apresenta quando se trata de conforto em pontos de ônibus. Com a última licitação tendo sido aprovada em 2022, este trabalho apresenta fatores que poderiam ajudar a esse novos abrigos aumentando o bem-estar dos usuários e sua sensação de segurança. A partir disso, o objetivo foi projetar um sistema conceitual de abrigo de ônibus modular, sustentável e acessível que se adapte às diferentes dimensões das calçadas de Salvador e que priorize o conforto do usuário, a percepção de segurança e o bem-estar. Com auxílio da metodologia UCD, esse trabalho foi desenvolvido focado no usuário, passando por uma pesquisa de campo e revisão bibliográfica que proporcionaram tanto as necessidades principais, quanto os melhores métodos de resolver os problemas identificados por meio de teorias previamente testadas. Assim, alcançou-se o resultado projetual, que revelou ser possível projetar para para pessoas com habilidades diversas — como prevê o design universal — de forma modular, atendendo as demandas da cidade de Salvador.",
+      "Vertente do Design (Keywords)": "Design Social"
+    },
+    {
+      "Título": "O Processo do Design de Animação do Curta-Metragem 2D \"Aniversário\"",
+      "Autor": "Aristóteles Santos Souza",
+      "Data": 2025,
+      "Orientador": "Félix de Souza Neto",
+      "Palavras-chave": "design de animação; curta-metragem; narrativa visual; cor; design de personagem",
+      "Resumo": "Este trabalho apresenta a produção do curta-metragem 2D Aniversário, destacando o papel do design de animação como elemento narrativo e estético. A animação aborda temas como solidão e superação emocional por meio do personagem Moon. A pesquisa investiga como os elementos do design contribuem para criar experiências significativas no espectador. A metodologia, baseada em Winder e Dowlatabadi (2011), orientou as etapas de pré-produção, produção e pós-produção. O resultado foi uma obra de estética minimalista e uso expressivo das cores, evidenciando o design como recurso essencial na narrativa animada.",
+      "Vertente do Design (Keywords)": "Design Audiovisual"
+    },
+    {
+      "Título": "Da ergonomia às interfaces: inclusão dos idosos na era digital",
+      "Autor": "Vanessa Souza de Carvalho",
+      "Data": 2025,
+      "Orientador": "Rodrigo Luz Santos",
+      "Palavras-chave": "ergonomia; interface; idosos; inclusão; tecnologias; Design",
+      "Resumo": "O avanço tecnológico é um desafio para os idosos, que enfrentam dificuldades de adaptação. Refletindo sobre essas dificuldades surgiu o questionamento: A ergonomia e a interface do controle remoto da TV Smart (modelo LG 65UQ8050PSB.BWZ), foram pensadas nas necessidades de usabilidade e acessibilidade dos idosos? Como metodologia escolhemos o estudo de caso, através da análise da usabilidade desse controle e de um controle convencional por um grupo de 5 idosos tendo como parâmetro os 3 níveis de design de Donald Norma. Esse trabalho é de extrema relevância por proporcionar a reflexão sobre a inclusão dos idosos nas novas tecnologias. Conclui-se que embora o controle remoto obtenha um design moderno e multifuncionalidades, ele apresenta obstáculos significativos para os idosos tanto na usabilidade quanto na acessibilidade. O design inclusivo, muitas vezes ignora ou não lembra das limitações motoras e cognitivas desse público.",
+      "Vertente do Design (Keywords)": "Web Design"
+    }
+  ]
+}
